@@ -3,7 +3,7 @@
 <a href="https://github.com/d3blocks/d3blocks">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/d3blocks/d3blocks/main/docs/figs/logo.png">
-    <img src="https://raw.githubusercontent.com/d3blocks/d3blocks/main/docs/figs/logo.png" alt="d3blocks logo" width="200">
+    <img src="https://raw.githubusercontent.com/d3blocks/d3blocks/main/docs/figs/logo.png" alt="d3blocks logo" width="400">
   </picture>
 </a>
 
